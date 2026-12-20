@@ -3,7 +3,7 @@
     "fingerprint": "5dcfa1343aaaaeb4d486eaa4d08935b6154abc3ccb3cc3f2f3442e2066111b97",
     "title_fingerprint": "bddb5c40d46221d3f4292f63ce1784a81a8724acf7de200b1eeed8591f7f3be0",
     "source": "bahr",
-    "url": "https://bahr.sa/projects/recruitments/01a28339-8fe5-70c8-8e32-06179e7db374",
+    "url": "https://bahr.sa/projects/recruitments/01a284c8-bf0c-7113-b4c4-6134ab268c3b",
     "title": "(بدون عنوان)",
     "normalized_title": "بدون عنوان",
     "normalized_description": "مبلغ شهري شهر",
@@ -13,13 +13,13 @@
       "عنوان"
     ],
     "first_seen": "2026-06-11T10:54:50.332201+00:00",
-    "last_seen": "2026-12-19T22:54:50.753258+00:00"
+    "last_seen": "2026-12-20T01:45:40.172177+00:00"
   },
   "1e26c7468e35c0a5faab997c14c569e8a8dfb5854e7736e530f345aa64fc887c": {
     "fingerprint": "1e26c7468e35c0a5faab997c14c569e8a8dfb5854e7736e530f345aa64fc887c",
     "title_fingerprint": "5a0374f3ff5a274db44e0e4bde0a861837b65db5e3630d97a96ec7b12cbfd513",
     "source": "bahr",
-    "url": "https://bahr.sa/projects/recruitments/01a282a8-206e-702f-915f-b583e4a515bf",
+    "url": "https://bahr.sa/projects/recruitments/01a28907-c314-7313-8dcc-fe2764d3b755",
     "title": "غير محدد",
     "normalized_title": "غير محدد",
     "normalized_description": "الميزانيه",
@@ -29,7 +29,7 @@
       "محدد"
     ],
     "first_seen": "2026-06-11T10:54:50.332620+00:00",
-    "last_seen": "2026-12-19T22:54:50.753354+00:00"
+    "last_seen": "2026-12-20T01:45:40.172205+00:00"
   },
   "318940a561f56c3d940354447ac863e7e4f60c4e796d30535edb884b61094a7a": {
     "fingerprint": "318940a561f56c3d940354447ac863e7e4f60c4e796d30535edb884b61094a7a",
@@ -3766,7 +3766,7 @@
       "معهم"
     ],
     "first_seen": "2026-12-19T19:42:53.067383+00:00",
-    "last_seen": "2026-12-19T22:54:50.754561+00:00"
+    "last_seen": "2026-12-20T01:45:40.172942+00:00"
   },
   "3c0a424816f323854b5dc5d36a85555bacae0b326f2a6c9cb013e8e43ef138b9": {
     "fingerprint": "3c0a424816f323854b5dc5d36a85555bacae0b326f2a6c9cb013e8e43ef138b9",
@@ -3793,7 +3793,7 @@
       "ads"
     ],
     "first_seen": "2026-12-19T19:42:53.068097+00:00",
-    "last_seen": "2026-12-19T22:54:50.755102+00:00"
+    "last_seen": "2026-12-20T01:45:40.173254+00:00"
   },
   "f3b7ca2ce7743e5fdbd6fc9c32e8ea29af5b14e55c9ef36f516485098b60eb81": {
     "fingerprint": "f3b7ca2ce7743e5fdbd6fc9c32e8ea29af5b14e55c9ef36f516485098b60eb81",
@@ -3812,7 +3812,7 @@
       "بنشر"
     ],
     "first_seen": "2026-12-19T19:42:53.068396+00:00",
-    "last_seen": "2026-12-19T22:54:50.755341+00:00"
+    "last_seen": "2026-12-20T01:45:40.173399+00:00"
   },
   "9adacec6731aca1cac7761028800223304f53f9c8bf54fe6ee6e3ddff185c234": {
     "fingerprint": "9adacec6731aca1cac7761028800223304f53f9c8bf54fe6ee6e3ddff185c234",
@@ -3831,7 +3831,7 @@
       "نسائيه"
     ],
     "first_seen": "2026-12-19T19:42:53.068970+00:00",
-    "last_seen": "2026-12-19T22:54:50.755790+00:00"
+    "last_seen": "2026-12-20T01:45:40.173682+00:00"
   },
   "d0eb1131297634ec01ec3fb01192dcda39d1f33eb90e0dc61761828b09d17270": {
     "fingerprint": "d0eb1131297634ec01ec3fb01192dcda39d1f33eb90e0dc61761828b09d17270",
@@ -3852,7 +3852,7 @@
       "بالكويت"
     ],
     "first_seen": "2026-12-19T19:42:53.069529+00:00",
-    "last_seen": "2026-12-19T22:54:50.756257+00:00"
+    "last_seen": "2026-12-20T01:45:40.173964+00:00"
   },
   "58e745cb664aa1cb7881cf75056d53662bd5efaf7ec37495a2cf78f741691121": {
     "fingerprint": "58e745cb664aa1cb7881cf75056d53662bd5efaf7ec37495a2cf78f741691121",
@@ -3869,7 +3869,7 @@
       "ai"
     ],
     "first_seen": "2026-12-19T19:42:53.069699+00:00",
-    "last_seen": "2026-12-19T22:54:50.756407+00:00"
+    "last_seen": "2026-12-20T01:45:40.174056+00:00"
   },
   "20a0c0ee4a3a2b58c2ddd25ecede3e073e03a2fe732515cc51f95e808fce83c3": {
     "fingerprint": "20a0c0ee4a3a2b58c2ddd25ecede3e073e03a2fe732515cc51f95e808fce83c3",
@@ -3896,7 +3896,7 @@
       "شركات"
     ],
     "first_seen": "2026-12-19T19:42:53.070305+00:00",
-    "last_seen": "2026-12-19T22:54:50.756903+00:00"
+    "last_seen": "2026-12-20T01:45:40.174365+00:00"
   },
   "1d6e7ed51ec1add2e4d3e4ed5e6b7c2c1df18f924777a20b35efe8585579ae48": {
     "fingerprint": "1d6e7ed51ec1add2e4d3e4ed5e6b7c2c1df18f924777a20b35efe8585579ae48",
@@ -3922,7 +3922,7 @@
       "للمداخل"
     ],
     "first_seen": "2026-12-19T19:42:53.070907+00:00",
-    "last_seen": "2026-12-19T22:54:50.757444+00:00"
+    "last_seen": "2026-12-20T01:45:40.174679+00:00"
   },
   "45d2eeae2bf0f9aaea652b69bc3f7ccfe71da0453a99b2b01209a88afa66e3ec": {
     "fingerprint": "45d2eeae2bf0f9aaea652b69bc3f7ccfe71da0453a99b2b01209a88afa66e3ec",
@@ -3976,7 +3976,7 @@
       "نقديه"
     ],
     "first_seen": "2026-12-19T22:54:50.753551+00:00",
-    "last_seen": "2026-12-19T22:54:50.753553+00:00"
+    "last_seen": "2026-12-20T01:45:40.172323+00:00"
   },
   "fe6595cb96478a7e111921610c4e079848ffe4339f94ae39b2186e1d155b1aaf": {
     "fingerprint": "fe6595cb96478a7e111921610c4e079848ffe4339f94ae39b2186e1d155b1aaf",
@@ -4001,6 +4001,66 @@
       "جاهز"
     ],
     "first_seen": "2026-12-19T22:54:50.754073+00:00",
-    "last_seen": "2026-12-19T22:54:50.754076+00:00"
+    "last_seen": "2026-12-20T01:45:40.172652+00:00"
+  },
+  "9e37f05ef68df8ef0a861f63e0047792f9545d6b326ff31cbf383cd40681e2d0": {
+    "fingerprint": "9e37f05ef68df8ef0a861f63e0047792f9545d6b326ff31cbf383cd40681e2d0",
+    "title_fingerprint": "5e25cec548aefca5b905bc20ea5f12039962c742543101a258b9df5513000381",
+    "source": "bahr",
+    "url": "https://bahr.sa/projects/recruitments/01a28555-37c7-77d1-8e7f-a500a9b5ab13",
+    "title": "الميزانية",
+    "normalized_title": "الميزانيه",
+    "normalized_description": "الميزانيه 800",
+    "normalized_text": "الميزانيه الميزانيه 800",
+    "title_tokens": [
+      "الميزانيه"
+    ],
+    "first_seen": "2026-12-20T01:45:40.171838+00:00",
+    "last_seen": "2026-12-20T01:45:40.171840+00:00"
+  },
+  "755eed7610c83e3ea282914d376aaae8ea0e1b60e495c1dcfac2781db8cc6781": {
+    "fingerprint": "755eed7610c83e3ea282914d376aaae8ea0e1b60e495c1dcfac2781db8cc6781",
+    "title_fingerprint": "5e25cec548aefca5b905bc20ea5f12039962c742543101a258b9df5513000381",
+    "source": "bahr",
+    "url": "https://bahr.sa/projects/recruitments/01a28541-0d71-7924-b5b0-a807faf91ab7",
+    "title": "الميزانية",
+    "normalized_title": "الميزانيه",
+    "normalized_description": "الميزانيه 100",
+    "normalized_text": "الميزانيه الميزانيه 100",
+    "title_tokens": [
+      "الميزانيه"
+    ],
+    "first_seen": "2026-12-20T01:45:40.171888+00:00",
+    "last_seen": "2026-12-20T01:45:40.171890+00:00"
+  },
+  "b56bcebda495a8738d9d274b5f62007bf5241fd2cbced4170a4a64ffec8bc3e1": {
+    "fingerprint": "b56bcebda495a8738d9d274b5f62007bf5241fd2cbced4170a4a64ffec8bc3e1",
+    "title_fingerprint": "5e25cec548aefca5b905bc20ea5f12039962c742543101a258b9df5513000381",
+    "source": "bahr",
+    "url": "https://bahr.sa/projects/recruitments/01a28d22-caca-7aad-9480-96a38bbdb9fe",
+    "title": "الميزانية",
+    "normalized_title": "الميزانيه",
+    "normalized_description": "الميزانيه 700",
+    "normalized_text": "الميزانيه الميزانيه 700",
+    "title_tokens": [
+      "الميزانيه"
+    ],
+    "first_seen": "2026-12-20T01:45:40.171936+00:00",
+    "last_seen": "2026-12-20T01:45:40.171937+00:00"
+  },
+  "13386483d3a96a36cc8118e5a06b4a11eeff84f42b2ce828d1f85852666d43dc": {
+    "fingerprint": "13386483d3a96a36cc8118e5a06b4a11eeff84f42b2ce828d1f85852666d43dc",
+    "title_fingerprint": "5e25cec548aefca5b905bc20ea5f12039962c742543101a258b9df5513000381",
+    "source": "bahr",
+    "url": "https://bahr.sa/projects/recruitments/01a288c4-0df3-74dd-8d5c-2a3cb86abee4",
+    "title": "الميزانية",
+    "normalized_title": "الميزانيه",
+    "normalized_description": "الميزانيه 1700",
+    "normalized_text": "الميزانيه الميزانيه 1700",
+    "title_tokens": [
+      "الميزانيه"
+    ],
+    "first_seen": "2026-12-20T01:45:40.172099+00:00",
+    "last_seen": "2026-12-20T01:45:40.172100+00:00"
   }
 }
